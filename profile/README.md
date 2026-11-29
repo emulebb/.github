@@ -7,7 +7,7 @@
 <h1 align="center">eMuleBB</h1>
 <p align="center">
   <strong>eD2K &middot; Kad &middot; Rust</strong><br />
-  eMuleBB Rust is an eD2K/Kad client for Windows, Linux and macOS, operated through a browser console and authenticated REST API.
+  eMuleBB Rust is the universal eMule daemon for long-running downloads and seeding from large libraries. Control eD2K and Kad in your browser or through the authenticated REST API.
 </p>
 
 <p align="center">
@@ -26,6 +26,7 @@
 </p>
 
 **Active beta.** CI-gated nightly builds are the public testing channel. Beta 3 is the next development target.
+Choose the newest dated Nightly for Windows, Linux, macOS, Android, or Linux containers.
 
 ---
 
@@ -59,7 +60,7 @@
 </tr>
 </table>
 
-See the platform guide for package checks, network-validation scope and the limits of the published proof.
+See the platform guide for available builds, supported configurations, and the evidence for each package.
 
 - [Choose the newest dated nightly build](https://github.com/emulebb/emulebb-rust/releases)
 - [Report eMuleBB Rust issues](https://github.com/emulebb/emulebb-rust/issues)
