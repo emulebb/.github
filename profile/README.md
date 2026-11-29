@@ -4,111 +4,38 @@
   <img src="https://emulebb.github.io/assets/brand/emulebb-logo-256.png" width="160" height="160" alt="eMuleBB Rust pixel donkey identity" />
 </p>
 
-<h1 align="center">eMuleBB</h1>
+<h1 align="center">eMuleBB Rust</h1>
 <p align="center">
-  <strong>eD2K &middot; Kad &middot; Rust</strong><br />
-  eMuleBB Rust is an eD2K/Kad client for Windows, Linux and macOS, operated through a browser console and authenticated REST API.
+  <strong>The universal eMule daemon</strong><br />
+  Search eD2K and Kad, manage downloads in your browser, keep large libraries seeding, and automate through the authenticated REST API. Run the eD2K/Kad client on a small ARM machine, a desktop, a server or Android.
 </p>
 
-<p align="center">
-  <a href="https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-GETTING-STARTED/"><strong>Use eMuleBB Rust</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-CONTRIBUTING/"><strong>Develop with eMuleBB Rust</strong></a>
-</p>
-<p align="center">
-  <a href="https://github.com/emulebb/emulebb-rust/releases">Nightly downloads</a> &middot;
-  <a href="https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-DOWNLOADS-PLATFORMS/">Platforms</a> &middot;
-  <a href="https://emulebb.github.io/emulebb-tooling/">Documentation</a> &middot;
-  <a href="https://github.com/orgs/emulebb/projects/3">Roadmap</a>
-</p>
-<p align="center">
-  <a href="https://github.com/emulebb/emulebb-rust/actions/workflows/ci.yml"><img src="https://github.com/emulebb/emulebb-rust/actions/workflows/ci.yml/badge.svg?branch=main" alt="Rust CI" /></a>
-  <a href="https://github.com/emulebb/emulebb-tooling/actions/workflows/docs-site.yml"><img src="https://github.com/emulebb/emulebb-tooling/actions/workflows/docs-site.yml/badge.svg?branch=main" alt="Documentation build" /></a>
-</p>
+**Active beta.** Choose the newest dated Nightly for Windows, Linux, macOS, Android, or Linux containers.
 
-**Active beta.** CI-gated nightly builds are the public testing channel. Beta 3 is the next development target.
+## Get started
 
----
+- **Use eMuleBB Rust** · [First launch](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-GETTING-STARTED/) · [Platforms](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-DOWNLOADS-PLATFORMS/) · [Nightly downloads](https://github.com/emulebb/emulebb-rust/releases)
+- **Develop with eMuleBB Rust** · [Contributor guide](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-CONTRIBUTING/) · [REST API](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/api/GUIDE-API-CONSUMERS/) · [Roadmap](https://github.com/orgs/emulebb/projects/3)
 
-## Use or develop
+## Repositories
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>Use eMuleBB Rust</h3>
-<p>Choose your package, start the daemon and open the browser console.</p>
-<a href="https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-DOWNLOADS-PLATFORMS/">Choose a platform</a> &middot; <a href="https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-GETTING-STARTED/">First launch</a>
-</td>
-<td width="50%" valign="top">
-<h3>Develop with eMuleBB Rust</h3>
-<p>Build the client, improve the WebUI or connect an integration.</p>
-<a href="https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-CONTRIBUTING/">Contributor guide</a> &middot; <a href="https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/api/GUIDE-API-CONSUMERS/">REST API</a>
-</td>
-</tr>
-</table>
+- [`emulebb-rust`](https://github.com/emulebb/emulebb-rust) · The universal eMule daemon. Source, nightly builds, and issues.
+- [`emulebb-tooling`](https://github.com/emulebb/emulebb-tooling) · Product guides, API contracts, and engineering policy.
+- [`emulebb-build`](https://github.com/emulebb/emulebb-build) · Workspace setup, builds, validation, and packaging.
+- [`emulebb-build-tests`](https://github.com/emulebb/emulebb-build-tests) · Protocol parity, interoperability, and package qualification.
 
-## What you can do
-
-<table>
-<tr>
-<td width="50%" valign="top"><h3>Browser console</h3><p>Search eD2K/Kad, manage transfers and monitor chosen shared folders.</p></td>
-<td width="50%" valign="top"><h3>REST automation</h3><p>Use authenticated requests and a documented API contract.</p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3>Network controls</h3><p>Review interfaces, connection status and diagnostics.</p></td>
-<td width="50%" valign="top"><h3>Identifiable builds</h3><p>Inspect source-bound manifests, checksums and provenance.</p></td>
-</tr>
-</table>
-
-See the platform guide for package checks, network-validation scope and the limits of the published proof.
-
-- [Choose the newest dated nightly build](https://github.com/emulebb/emulebb-rust/releases)
-- [Report eMuleBB Rust issues](https://github.com/emulebb/emulebb-rust/issues)
-
-## Work across the project
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/emulebb/emulebb-rust">emulebb-rust</a></h3>
-<p>Active Rust beta and current product-development lane.</p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/emulebb/emulebb-tooling">emulebb-tooling</a></h3>
-<p>Public roadmap, lifecycle policy, product docs, and engineering references.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/emulebb/emulebb-build">emulebb-build</a></h3>
-<p>Workspace, build, validation, packaging, and release orchestration.</p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/emulebb/emulebb-build-tests">emulebb-build-tests</a></h3>
-<p>Shared Rust and MFC diagnostics, compatibility, live-network, and parity harness.</p>
-</td>
-</tr>
-</table>
-
-## Maintenance and references
-
-eMuleBB Rust is the active product-development lane. The MFC client remains the stable Windows diagnostic baseline and may receive critical fixes and bounded, low-risk maintenance.
-
-- [Stable maintenance downloads](https://github.com/emulebb/emulebb/releases/tag/emulebb-v0.7.3): Version 0.7.3 remains published while the 0.7.x line provides diagnostics, critical fixes, and bounded maintenance.
+[Website](https://emulebb.github.io/) · [Documentation](https://emulebb.github.io/emulebb-tooling/) · [Report a Rust issue](https://github.com/emulebb/emulebb-rust/issues)
 
 <details>
-<summary>Test infrastructure and compatibility references</summary>
+<summary>Compatibility and diagnostics</summary>
 
-- [`emulebb`](https://github.com/emulebb/emulebb): Stable 0.7.x Windows client, diagnostic baseline, and critical-fix maintenance lane.
-- [`ed2k-server`](https://github.com/emulebb/ed2k-server): Sole local deterministic eD2K server, maintained as a minimal upstream-aligned Rust fork.
-- [aMule upstream](https://github.com/amule-org/amule) (`master`): Actively developed upstream client used for analysis and future interoperability.
-- [eMule stock 0.72](https://github.com/irwir/eMule) (`v0.72a`): Stock compatibility baseline for protocol and state-machine parity.
+The MFC Windows client is a reference for protocol parity and diagnostics.
+
+- [`emulebb`](https://github.com/emulebb/emulebb) · Windows reference client for protocol parity and diagnostics.
+- [`ed2k-server`](https://github.com/emulebb/ed2k-server) · Deterministic local eD2K server for interoperability tests.
+- [aMule upstream](https://github.com/amule-org/amule) (`master`) · Current upstream interoperability reference.
+- [eMule stock 0.72](https://github.com/irwir/eMule) (`v0.72a`) · Stock compatibility baseline for protocol and state-machine parity.
+
+[MFC 0.7.3 release archive](https://github.com/emulebb/emulebb/releases/tag/emulebb-v0.7.3)
 
 </details>
-
-## Keep in touch
-
-- [Read the public documentation](https://emulebb.github.io/emulebb-tooling/)
-- [Review the eMuleBB Roadmap](https://github.com/orgs/emulebb/projects/3)
-- [Open the organization website](https://emulebb.github.io/)
-
-Please report issues in the repository that owns the affected code.
