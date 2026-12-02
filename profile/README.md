@@ -7,7 +7,7 @@
 <h1 align="center">eMuleBB Rust</h1>
 <p align="center">
   <strong>The universal eMule daemon</strong><br />
-  Search eD2K and Kad, manage downloads in your browser, keep large libraries seeding, and automate through the authenticated REST API. Run the eD2K/Kad client on a small ARM machine, a desktop, a server or Android.
+  Search eD2K and Kad, manage transfers in your browser, keep your library seeding, and automate through the authenticated REST API. Run the headless eD2K/Kad client on small ARM systems, desktops, servers, and Android.
 </p>
 
 **Active beta.** Choose the newest dated Nightly for Windows, Linux, macOS, Android, or Linux containers.
@@ -15,7 +15,7 @@
 ## Get started
 
 - **Use eMuleBB Rust** · [First launch](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-GETTING-STARTED/) · [Platforms](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-DOWNLOADS-PLATFORMS/) · [Nightly downloads](https://github.com/emulebb/emulebb-rust/releases)
-- **Develop with eMuleBB Rust** · [Contributor guide](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-CONTRIBUTING/) · [REST API](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/api/GUIDE-API-CONSUMERS/) · [Roadmap](https://github.com/orgs/emulebb/projects/3)
+- **Develop with eMuleBB Rust** · [Contributor guide](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-CONTRIBUTING/) · [REST API](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/api/GUIDE-API-CONSUMERS/) · [Roadmap](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/#roadmap)
 
 ## Repositories
 
