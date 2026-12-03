@@ -7,7 +7,7 @@
 <h1 align="center">eMuleBB Rust</h1>
 <p align="center">
   <strong>The universal eMule daemon</strong><br />
-  Search eD2K and Kad, manage transfers in your browser, keep your library seeding, and automate through the authenticated REST API. Run the headless eD2K/Kad client on small ARM systems, desktops, servers, and Android.
+  A headless eD2K/Kad client built for resource-efficient sharing, large libraries, and unattended operation. Manage it through its embedded WebUI or authenticated REST API.
 </p>
 
 **Active beta.** Choose the newest dated Nightly for Windows, Linux, macOS, Android, or Linux containers.
