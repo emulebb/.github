@@ -7,15 +7,19 @@
 <h1 align="center">eMuleBB Rust</h1>
 <p align="center">
   <strong>The universal eMule daemon</strong><br />
-  Search eD2K and Kad, manage downloads in your browser, keep large libraries seeding, and automate through the authenticated REST API. Run the eD2K/Kad client on a small ARM machine, a desktop, a server or Android.
+  A headless eD2K/Kad client built for resource-efficient sharing, large libraries, and unattended operation. Manage it through its embedded WebUI or authenticated REST API.
+</p>
+
+<p align="center">
+  <a href="https://github.com/emulebb/emulebb-rust/releases"><img src="https://img.shields.io/badge/Download-Nightly-0969DA?style=for-the-badge&amp;logo=github" alt="Download Nightly" /></a>
 </p>
 
 **Active beta.** Choose the newest dated Nightly for Windows, Linux, macOS, Android, or Linux containers.
 
 ## Get started
 
-- **Use eMuleBB Rust** · [First launch](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-GETTING-STARTED/) · [Platforms](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-DOWNLOADS-PLATFORMS/) · [Nightly downloads](https://github.com/emulebb/emulebb-rust/releases)
-- **Develop with eMuleBB Rust** · [Contributor guide](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-CONTRIBUTING/) · [REST API](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/api/GUIDE-API-CONSUMERS/) · [Roadmap](https://github.com/orgs/emulebb/projects/3)
+- **Use eMuleBB Rust** · [First launch](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-GETTING-STARTED/) · [Platforms](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-DOWNLOADS-PLATFORMS/)
+- **Develop with eMuleBB Rust** · [Contributor guide](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/reference/GUIDE-CONTRIBUTING/) · [REST API](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/api/GUIDE-API-CONSUMERS/) · [Roadmap](https://emulebb.github.io/emulebb-tooling/products/emulebb-rust/#roadmap)
 
 ## Repositories
 
