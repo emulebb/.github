@@ -7,14 +7,14 @@
 <h1 align="center">eMuleBB Rust</h1>
 <p align="center">
   <strong>The universal eMule daemon</strong><br />
-  A headless daemon that acts as an eD2K and Kad client. Use its WebUI or authenticated REST API to find, download, and share files. Run it on an Android phone, a PC, a NAS, or Linux on IBM Z.
+  An eD2K and Kad daemon for large libraries, unattended downloads, and long-running sharing. Manage it through a browser or authenticated REST API on supported Windows, macOS, Linux, Android, and NAS systems.
 </p>
 
 <p align="center">
-  <a href="https://github.com/emulebb/emulebb-rust/releases"><img src="https://img.shields.io/badge/Download-Nightly-0969DA?style=for-the-badge&amp;logo=github" alt="Download Nightly" /></a>
+  <a href="https://github.com/emulebb/emulebb-rust/releases"><img src="https://img.shields.io/badge/Browse-Releases-0969DA?style=for-the-badge&amp;logo=github" alt="Browse releases" /></a>
 </p>
 
-**Active beta.** Choose the newest dated Nightly for Android, Windows, macOS, Linux on PCs and servers, IBM Z, LoongArch, routers, and NAS containers.
+**Stable.** Choose the latest numbered release for regular use. Choose a dated prerelease to test changes ahead of Stable.
 
 ## Get started
 
@@ -29,7 +29,7 @@
 
 ## Repositories
 
-- [`emulebb-rust`](https://github.com/emulebb/emulebb-rust) · The universal eMule daemon. Source, nightly builds, and issues.
+- [`emulebb-rust`](https://github.com/emulebb/emulebb-rust) · The universal eMule daemon. Source, Stable releases, Nightly builds, and issues.
 - [`emulebb-tooling`](https://github.com/emulebb/emulebb-tooling) · Product guides, API contracts, and engineering policy.
 - [`emulebb-build`](https://github.com/emulebb/emulebb-build) · Workspace setup, builds, validation, and packaging.
 - [`emulebb-build-tests`](https://github.com/emulebb/emulebb-build-tests) · Protocol parity, interoperability, and package qualification.
@@ -39,13 +39,13 @@
 <details>
 <summary>Compatibility and diagnostics</summary>
 
-The MFC Windows client is a reference for protocol parity and diagnostics.
+The archived MFC Windows client remains available for protocol parity and diagnostics.
 
-- [`emulebb`](https://github.com/emulebb/emulebb) · Windows reference client for protocol parity and diagnostics.
+- [`emulebb`](https://github.com/emulebb/emulebb) · Archived Windows client retained for protocol parity and diagnostics.
 - [`ed2k-server`](https://github.com/emulebb/ed2k-server) · Deterministic local eD2K server for interoperability tests.
 - [aMule upstream](https://github.com/amule-org/amule) (`master`) · Current upstream interoperability reference.
 - [eMule stock 0.72](https://github.com/irwir/eMule) (`v0.72a`) · Stock compatibility baseline for protocol and state-machine parity.
 
-[MFC 0.7.3 release archive](https://github.com/emulebb/emulebb/releases/tag/emulebb-v0.7.3)
+[MFC 0.7.3 release archive](https://github.com/emulebb/emulebb/releases)
 
 </details>
