@@ -7,7 +7,7 @@
 <h1 align="center">eMuleBB Rust</h1>
 <p align="center">
   <strong>The universal eMule daemon</strong><br />
-  A headless daemon that acts as an eD2K and Kad client. Use its WebUI or authenticated REST API to find, download, and share files. Run it on an Android phone, a PC, a NAS, or Linux on IBM Z.
+  An eD2K and Kad daemon for large libraries, unattended downloads, and long-running sharing. Manage it through a browser or authenticated REST API on supported Windows, macOS, Linux, Android, and NAS systems.
 </p>
 
 <p align="center">
