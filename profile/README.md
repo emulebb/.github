@@ -14,7 +14,7 @@
   <a href="https://emulebb.org/downloads/"><img src="https://img.shields.io/badge/Browse-Releases-0969DA?style=for-the-badge&amp;logo=github" alt="Browse releases" /></a>
 </p>
 
-**Stable.** Choose the latest numbered release for regular use. Choose a dated prerelease to test changes ahead of Stable.
+**Stable.** Choose the latest numbered release for regular use. Browse dated prereleases in the release archive.
 
 ## Get started
 
