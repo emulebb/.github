@@ -7,25 +7,26 @@
 <h1 align="center">eMuleBB Rust</h1>
 <p align="center">
   <strong>The universal eMule daemon</strong><br />
-  An eD2K and Kad daemon for large libraries, unattended downloads, and long-running sharing. Manage it through a browser or authenticated REST API on supported Windows, macOS, Linux, Android, and NAS systems.
+  Search, download, and share on eD2K and Kad. Run eMuleBB Rust on Windows, macOS, Linux, Android, or a supported NAS, and manage transfers from your browser or through the REST API.
 </p>
 
 <p align="center">
-  <a href="https://github.com/emulebb/emulebb-rust/releases"><img src="https://img.shields.io/badge/Browse-Releases-0969DA?style=for-the-badge&amp;logo=github" alt="Browse releases" /></a>
+  <a href="https://emulebb.org/downloads/"><img src="https://img.shields.io/badge/Browse-Releases-0969DA?style=for-the-badge&amp;logo=github" alt="Browse releases" /></a>
 </p>
 
 **Stable.** Choose the latest numbered release for regular use. Choose a dated prerelease to test changes ahead of Stable.
 
 ## Get started
 
-- **Use eMuleBB Rust** · [First launch](https://emulebb.org/emulebb-tooling/products/emulebb-rust/reference/GUIDE-GETTING-STARTED/) · [Platforms](https://emulebb.org/emulebb-tooling/products/emulebb-rust/reference/GUIDE-DOWNLOADS-PLATFORMS/)
+- **Use eMuleBB Rust** · [Download](https://emulebb.org/downloads/) · [First launch](https://emulebb.org/emulebb-tooling/products/emulebb-rust/reference/GUIDE-GETTING-STARTED/) · [Platforms](https://emulebb.org/emulebb-tooling/products/emulebb-rust/reference/GUIDE-DOWNLOADS-PLATFORMS/)
 - **Develop with eMuleBB Rust** · [Contributor guide](https://emulebb.org/emulebb-tooling/products/emulebb-rust/reference/GUIDE-CONTRIBUTING/) · [REST API](https://emulebb.org/emulebb-tooling/products/emulebb-rust/api/GUIDE-API-CONSUMERS/) · [Roadmap](https://emulebb.org/emulebb-tooling/products/emulebb-rust/#roadmap)
+- **Compare clients** · [eD2K and Kad project directory](https://emulebb.org/emulebb-tooling/reference/ED2K-PROJECT-INVENTORY/) · [eMule Today](https://emule-today.pages.dev/ecosystem/)
 
 ## Built to run unattended
 
 - Linux stress tests exercised 50,000 and 100,000 shared files, transfers, Kad activity, and restart recovery.
-- GitHub Actions builds and qualifies releases. Packages publish SHA-256 checksums and SBOMs where available.
-- Dependabot proposes dependency updates, and CodeQL checks the code.
+- [GitHub Actions](https://github.com/emulebb/emulebb-rust/actions) builds and tests release packages. Published packages include SHA-256 checksums.
+- [Dependabot](https://github.com/emulebb/emulebb-rust/blob/main/.github/dependabot.yml) proposes dependency updates. CodeQL scans the source.
 
 ## Repositories
 
@@ -34,7 +35,7 @@
 - [`emulebb-build`](https://github.com/emulebb/emulebb-build) · Workspace setup, builds, validation, and packaging.
 - [`emulebb-build-tests`](https://github.com/emulebb/emulebb-build-tests) · Protocol parity, interoperability, and package qualification.
 
-[Website](https://emulebb.org/) · [Documentation](https://emulebb.org/emulebb-tooling/) · [Report a Rust issue](https://github.com/emulebb/emulebb-rust/issues)
+[Website](https://emulebb.org/) · [Documentation](https://emulebb.org/emulebb-tooling/) · [GitHub Releases](https://github.com/emulebb/emulebb-rust/releases) · [Report a Rust issue](https://github.com/emulebb/emulebb-rust/issues)
 
 <details>
 <summary>Compatibility and diagnostics</summary>
