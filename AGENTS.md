@@ -25,8 +25,8 @@ local deltas only.
   `python ..\emulebb-tooling\helpers\public-presence.py render-org-profile
   --output profile\README.md`; do not hand-edit generated profile content.
 - Only shipped, landed, passed, or release-proven features belong in the public
-  profile copy. Keep version and release references in step with the current
-  release docs, including stable `0.7.3` and any future active release train.
+  profile copy. Keep Rust release references in step with the public-presence
+  contract and place legacy MFC releases under compatibility and diagnostics.
 - Keep English canonical.
 - Preserve technical terms such as `eD2K`, `Kad`, `REST`, `JSON`, `API`, `VPN`,
   `UPnP/NAT`, `x64`, `ARM64`, repo names, file paths, URLs, and code identifiers.
