@@ -31,9 +31,13 @@
 ## Repositories
 
 - [`emulebb-rust`](https://github.com/emulebb/emulebb-rust) · The universal eMule daemon. Source, Stable releases, Nightly builds, and issues.
-- [`emulebb-tooling`](https://github.com/emulebb/emulebb-tooling) · Product guides, API contracts, and engineering policy.
-- [`emulebb-build`](https://github.com/emulebb/emulebb-build) · Workspace setup, builds, validation, and packaging.
 - [`emulebb-build-tests`](https://github.com/emulebb/emulebb-build-tests) · Protocol parity, interoperability, and package qualification.
+- [`emulebb-build`](https://github.com/emulebb/emulebb-build) · Workspace setup, builds, validation, and packaging.
+- [`emulebb-tooling`](https://github.com/emulebb/emulebb-tooling) · Product guides, API contracts, and engineering policy.
+- [`emulebb.github.io`](https://github.com/emulebb/emulebb.github.io) · The official eMuleBB website and download guides.
+- [`.github`](https://github.com/emulebb/.github) · The GitHub organization profile.
+- [`emulebb-miniupnp`](https://github.com/emulebb/emulebb-miniupnp) · The pinned MiniUPnP dependency for Rust builds.
+- [`emulebb-libpcpnatpmp`](https://github.com/emulebb/emulebb-libpcpnatpmp) · The pinned PCP and NAT-PMP dependency for Rust builds.
 
 [Website](https://emulebb.org/) · [Documentation](https://emulebb.org/emulebb-tooling/) · [GitHub Releases](https://github.com/emulebb/emulebb-rust/releases) · [Report a Rust issue](https://github.com/emulebb/emulebb-rust/issues)
 
