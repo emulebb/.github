@@ -47,7 +47,7 @@
 The archived MFC Windows client remains available for protocol parity and diagnostics.
 
 - [`emulebb`](https://github.com/emulebb/emulebb) · Archived Windows client retained for protocol parity and diagnostics.
-- [`ed2k-server`](https://github.com/emulebb/ed2k-server) · Deterministic local eD2K server for interoperability tests.
+- [ed2k-server](https://github.com/andrey23127/ed2k-server) (`master`) · Upstream server for deterministic local eD2K interoperability tests.
 - [aMule upstream](https://github.com/amule-org/amule) (`master`) · Current upstream interoperability reference.
 - [eMule stock 0.72](https://github.com/irwir/eMule) (`v0.72a`) · Stock compatibility baseline for protocol and state-machine parity.
 
